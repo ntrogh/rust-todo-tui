@@ -1,0 +1,81 @@
+    Blocking waiting for file lock on build directory
+  30.869128329s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint: stale: changed "/mnt/c/temp/rust-todo-tui/target/debug/build/rustversion-d70f972e4b4cf0c8/out/version.expr"
+  30.869356356s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:           (vs) "/mnt/c/temp/rust-todo-tui/target/debug/.fingerprint/rustversion-211bfd3963d3ccb8/dep-lib-rustversion"
+  30.869369147s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1768944763, nanos: 0 } < FileTime { seconds: 1768944763, nanos: 375122900 }
+  31.527137487s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint: stale: changed "/mnt/c/temp/rust-todo-tui/target/debug/build/serde_core-7b7cb0cfdf46fc20/out/private.rs"
+  31.527218604s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:           (vs) "/mnt/c/temp/rust-todo-tui/target/debug/.fingerprint/serde_core-a2045ddd2bbb2331/dep-lib-serde_core"
+  31.527228156s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1768944763, nanos: 0 } < FileTime { seconds: 1768944763, nanos: 413725400 }
+  31.626325353s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint: fingerprint dirty for rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui)/Check { test: false }/TargetInner { name: "rust-todo-tui", doc: true, ..: with_path("/mnt/c/temp/rust-todo-tui/src/main.rs", Edition2021) }
+  31.626437205s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "ratatui" })
+  32.126837942s  INFO prepare_target{force=false package_id=ratatui v0.28.1 target="ratatui"}: cargo::core::compiler::fingerprint: fingerprint dirty for ratatui v0.28.1/Check { test: false }/TargetInner { benched: false, ..: lib_target("ratatui", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/ratatui-0.28.1/src/lib.rs", Edition2021) }
+  32.126973421s  INFO prepare_target{force=false package_id=ratatui v0.28.1 target="ratatui"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "strum_macros" })
+  32.163638656s  INFO prepare_target{force=false package_id=compact_str v0.8.1 target="compact_str"}: cargo::core::compiler::fingerprint: fingerprint dirty for compact_str v0.8.1/Check { test: false }/TargetInner { ..: lib_target("compact_str", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/compact_str-0.8.1/src/lib.rs", Edition2021) }
+  32.163718937s  INFO prepare_target{force=false package_id=compact_str v0.8.1 target="compact_str"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "castaway" })
+  32.198347279s  INFO prepare_target{force=false package_id=castaway v0.2.4 target="castaway"}: cargo::core::compiler::fingerprint: fingerprint dirty for castaway v0.2.4/Check { test: false }/TargetInner { ..: lib_target("castaway", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/castaway-0.2.4/src/lib.rs", Edition2018) }
+  32.198410702s  INFO prepare_target{force=false package_id=castaway v0.2.4 target="castaway"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rustversion" })
+  32.236389944s  INFO prepare_target{force=false package_id=rustversion v1.0.22 target="rustversion"}: cargo::core::compiler::fingerprint: fingerprint dirty for rustversion v1.0.22/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("rustversion", ["proc-macro"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/rustversion-1.0.22/src/lib.rs", Edition2018) }
+  32.236500256s  INFO prepare_target{force=false package_id=rustversion v1.0.22 target="rustversion"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/mnt/c/temp/rust-todo-tui/target/debug/.fingerprint/rustversion-211bfd3963d3ccb8/dep-lib-rustversion", reference_mtime: FileTime { seconds: 1768944763, nanos: 0 }, stale: "/mnt/c/temp/rust-todo-tui/target/debug/build/rustversion-d70f972e4b4cf0c8/out/version.expr", stale_mtime: FileTime { seconds: 1768944763, nanos: 375122900 } }))
+  32.753856039s  INFO prepare_target{force=false package_id=strum v0.26.3 target="strum"}: cargo::core::compiler::fingerprint: fingerprint dirty for strum v0.26.3/Check { test: false }/TargetInner { ..: lib_target("strum", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/strum-0.26.3/src/lib.rs", Edition2018) }
+  32.753953755s  INFO prepare_target{force=false package_id=strum v0.26.3 target="strum"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "strum_macros" })
+  32.799127233s  INFO prepare_target{force=false package_id=strum_macros v0.26.4 target="strum_macros"}: cargo::core::compiler::fingerprint: fingerprint dirty for strum_macros v0.26.4/Build/TargetInner { for_host: true, proc_macro: true, ..: lib_target("strum_macros", ["proc-macro"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/strum_macros-0.26.4/src/lib.rs", Edition2018) }
+  32.799207800s  INFO prepare_target{force=false package_id=strum_macros v0.26.4 target="strum_macros"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "rustversion" })
+  32.913995396s  INFO prepare_target{force=false package_id=serde v1.0.228 target="serde"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde v1.0.228/Check { test: false }/TargetInner { ..: lib_target("serde", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.228/src/lib.rs", Edition2021) }
+  32.914138826s  INFO prepare_target{force=false package_id=serde v1.0.228 target="serde"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "serde_core" })
+  33.164281200s  INFO prepare_target{force=false package_id=serde_core v1.0.228 target="serde_core"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde_core v1.0.228/Check { test: false }/TargetInner { ..: lib_target("serde_core", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_core-1.0.228/src/lib.rs", Edition2021) }
+  33.164403888s  INFO prepare_target{force=false package_id=serde_core v1.0.228 target="serde_core"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/mnt/c/temp/rust-todo-tui/target/debug/.fingerprint/serde_core-a2045ddd2bbb2331/dep-lib-serde_core", reference_mtime: FileTime { seconds: 1768944763, nanos: 0 }, stale: "/mnt/c/temp/rust-todo-tui/target/debug/build/serde_core-7b7cb0cfdf46fc20/out/private.rs", stale_mtime: FileTime { seconds: 1768944763, nanos: 413725400 } }))
+  33.252681408s  INFO prepare_target{force=false package_id=serde_json v1.0.149 target="serde_json"}: cargo::core::compiler::fingerprint: fingerprint dirty for serde_json v1.0.149/Check { test: false }/TargetInner { ..: lib_target("serde_json", ["lib"], "/home/ntrogh/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde_json-1.0.149/src/lib.rs", Edition2021) }
+  33.252770189s  INFO prepare_target{force=false package_id=serde_json v1.0.149 target="serde_json"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "serde_core" })
+  33.437177668s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint: fingerprint error for rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui)/Check { test: true }/TargetInner { name: "rust-todo-tui", doc: true, ..: with_path("/mnt/c/temp/rust-todo-tui/src/main.rs", Edition2021) }
+  33.437384343s  INFO prepare_target{force=false package_id=rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui) target="rust-todo-tui"}: cargo::core::compiler::fingerprint:     err: failed to read `/mnt/c/temp/rust-todo-tui/target/debug/.fingerprint/rust-todo-tui-b3288e2ec3eb82eb/test-bin-rust-todo-tui`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panicking.rs:590:40
+  16: std::panicking::catch_unwind
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panicking.rs:553:19
+  17: std::panic::catch_unwind
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panicking.rs:590:40
+  20: std::panicking::catch_unwind
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panicking.rs:553:19
+  21: std::panic::catch_unwind
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/ded5c06cf21d2b93bffd5d884aa6e96934ee4234/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+   Compiling rustversion v1.0.22
+    Checking serde_core v1.0.228
+    Checking castaway v0.2.4
+   Compiling strum_macros v0.26.4
+    Checking serde v1.0.228
+    Checking serde_json v1.0.149
+    Checking compact_str v0.8.1
+    Checking strum v0.26.3
+    Checking ratatui v0.28.1
+    Checking rust-todo-tui v0.1.0 (/mnt/c/temp/rust-todo-tui)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 47.38s

@@ -1,0 +1,13 @@
+[package]
+name = "rust-todo-tui"
+version = "0.1.0"
+edition = "2021"
+description = "A terminal-based todo/task tracking application"
+authors = ["Your Name <you@example.com>"]
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dirs = "5.0"

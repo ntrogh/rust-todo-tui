@@ -1,0 +1,1 @@
+/mnt/c/temp/rust-todo-tui/target/debug/rust-todo-tui: /mnt/c/temp/rust-todo-tui/src/app.rs /mnt/c/temp/rust-todo-tui/src/main.rs /mnt/c/temp/rust-todo-tui/src/task.rs /mnt/c/temp/rust-todo-tui/src/ui.rs
