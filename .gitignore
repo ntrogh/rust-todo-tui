@@ -1,0 +1,16 @@
+# Generated files
+/target/
+
+# Dependency lock file (keep for binaries, optional for libraries)
+# Cargo.lock
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
