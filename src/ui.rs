@@ -69,7 +69,7 @@ pub fn render(f: &mut Frame, app: &App) {
 
     // Help bar
     let help_text = match app.input_mode {
-        InputMode::Normal => {
+        InputMode::Normal | InputMode::Splash => {
             "a: Add | ↑/k ↓/j: Navigate | Enter/Space: Toggle | d: Delete | q: Quit"
         }
         InputMode::Adding => "Enter: Save | Esc: Cancel",
