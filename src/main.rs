@@ -75,6 +75,9 @@ fn run_app<B: ratatui::backend::Backend>(
                             KeyCode::Char('d') | KeyCode::Delete => {
                                 app.delete_selected();
                             }
+                            KeyCode::Char('u') => {
+                                app.undo();
+                            }
                             _ => {}
                         },
                         InputMode::Adding => match key.code {
